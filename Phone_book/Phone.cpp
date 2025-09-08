@@ -2,11 +2,16 @@
 #include <iostream>
 using namespace std;
 
-Phone::Phone()
+Abonent::Abonent()
 {
+	name = nullptr;
+	home_num = 0;
+	work_num = 0;
+	mobile_num = 0;
+	add_info = nullptr;
 }
 
-Phone::Phone(const char* n, int h, int w, int m, const char* a)
+Abonent::Abonent(const char* n, int h, int w, int m, const char* a)
 {
 	name = new char[strlen(n) + 1];
 	strcpy_s(name, strlen(n) + 1, n);
@@ -21,44 +26,44 @@ Phone::Phone(const char* n, int h, int w, int m, const char* a)
 	strcpy_s(add_info, strlen(a) + 1, a);
 }
 
-Phone::~Phone()
+Abonent::~Abonent()
 {
 	cout << "\nDestructor";
 	delete[] name;
 	delete[] add_info;
 }
 
-void Phone::Print()
+void Abonent::Print()
 {
 	cout << "Name: " << name << "\nHome Number: " << home_num << "\nWork Number: " << work_num << "\nMobile Number: " << mobile_num << "\nAdditional Information: " << add_info << endl;
 }
 
-char* Phone::GetName()
+char* Abonent::GetName()
 {
 	return nullptr;
 }
 
-int Phone::GetHome()
+int Abonent::GetHome()
 {
 	return 0;
 }
 
-int Phone::GetWork()
+int Abonent::GetWork()
 {
 	return 0;
 }
 
-int Phone::GetMobile()
+int Abonent::GetMobile()
 {
 	return 0;
 }
 
-char* Phone::GetInfo()
+char* Abonent::GetInfo()
 {
 	return nullptr;
 }
 
-void Phone::SetName(const char* NewName)
+void Abonent::SetName(const char* NewName)
 {
 	if (name != nullptr)
 	{
@@ -68,7 +73,7 @@ void Phone::SetName(const char* NewName)
 	strcpy_s(name, strlen(NewName) + 1, NewName);
 }
 
-void Phone::SetHome(int NewHome)
+void Abonent::SetHome(int NewHome)
 {
 	if (NewHome < 0)
 	{
@@ -80,7 +85,7 @@ void Phone::SetHome(int NewHome)
 	}
 }
 
-void Phone::SetWork(int NewWork)
+void Abonent::SetWork(int NewWork)
 {
 	if (NewWork < 0)
 	{
@@ -92,7 +97,7 @@ void Phone::SetWork(int NewWork)
 	}
 }
 
-void Phone::SetMobile(int NewMobile)
+void Abonent::SetMobile(int NewMobile)
 {
 	if (NewMobile < 0)
 	{
@@ -104,7 +109,7 @@ void Phone::SetMobile(int NewMobile)
 	}
 }
 
-void Phone::SetInfo(const char* NewInfo)
+void Abonent::SetInfo(const char* NewInfo)
 {
 	if (add_info != nullptr)
 	{

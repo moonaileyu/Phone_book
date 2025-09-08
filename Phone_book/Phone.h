@@ -1,5 +1,5 @@
 #pragma once
-class Phone
+class Abonent
 {
 private:
 	char* name;
@@ -9,9 +9,9 @@ private:
 	char* add_info;
 
 public: 
-	Phone();
-	Phone(const char* n, int h, int w, int m, const char* a);
-	~Phone();
+	Abonent();
+	Abonent(const char* n, int h, int w, int m, const char* a);
+	~Abonent();
 	void Print();
 
 	char* GetName();
